@@ -22,8 +22,8 @@ We design practical security tooling for teams shipping LLM apps, autonomous age
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| **supradim Security** | Threat-model-driven code scanning, authorized live red teaming, and proof-backed vulnerability triage in one workspace. | Private Preview |
-| **Anti-Artex** | Agent-aware honeypots and active deception layer to neutralize autonomous AI attack tools and protect production assets. | Design / Early Access |
+| [**supradim-security**](https://github.com/Supradim/supradim-security) | Threat-model-driven code scanning, authorized live red teaming, and proof-backed vulnerability triage in one workspace. | Runnable Demo |
+| [**Anti-Artex**](https://github.com/Supradim/Anti-Artex) | Agent-aware honeypots and active deception layer to neutralize autonomous AI attack tools and protect production assets. | Design / Early Access |
 
 ---
 
