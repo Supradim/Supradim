@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/supradim-logo.jpg" alt="supradim 超弦维度" width="200" />
+  <a href="https://supradim.com/">
+    <img src="assets/supradim-logo.jpg" alt="supradim 超弦维度 — AI Security Engineering" width="200" />
+  </a>
 </p>
 
 <h1 align="center">supradim · 超弦维度</h1>
@@ -10,8 +12,9 @@
 </p>
 
 <p align="center">
-  <img alt="Focus" src="https://img.shields.io/badge/Focus-AI%20Security%20%26%20Red%20Teaming-b8ff4e?style=flat-square&labelColor=0f130f" />
-  <img alt="Location" src="https://img.shields.io/badge/Location-Hangzhou%20%2F%20Shanghai-0f130f?style=flat-square" />
+  <a href="https://supradim.com/"><img alt="Website" src="https://img.shields.io/badge/Website-supradim.com-b8ff4e?style=flat-square&labelColor=0f130f" /></a>
+  <img alt="Focus" src="https://img.shields.io/badge/Focus-AI%20Security%20%26%20Red%20Teaming-0f130f?style=flat-square" />
+  <img alt="Location" src="https://img.shields.io/badge/Location-Hangzhou%20%2F%20Shanghai-1f2937?style=flat-square" />
 </p>
 
 ---
@@ -37,5 +40,5 @@ We design practical security tooling for teams shipping LLM apps, autonomous age
 
 <p align="center">
   <em>Ship AI systems. Verify before attackers do.</em><br/>
-  <sub>© 2026 supradim (超弦维度)</sub>
+  <sub>© 2026 <a href="https://supradim.com/">supradim (超弦维度)</a> · <a href="https://supradim.com/">https://supradim.com/</a></sub>
 </p>
