@@ -30,6 +30,14 @@ We design practical security tooling for teams shipping LLM apps, autonomous age
 
 ---
 
+### Security Guides & Research
+
+- [MCP Security Complete Guide](https://supradim.com/blog/mcp-security) — Threat model, attack paths, detection checklist, and proof-backed testing for MCP servers and AI agents.
+- [Public MCP Vulnerability Cases (CVE Breakdown)](https://supradim.com/blog/mcp-vulnerabilities) — 7 vulnerability types mapped to public advisories, with detection and remediation steps.
+- [Defending Against Agentic AI Attacks](https://supradim.com/blog/agentic-ai-attacks) — Behavioral detection and active deception strategies against autonomous AI attack frameworks.
+
+---
+
 ### Core Principles
 
 - **Proof over noise** — Every reported issue comes with reproducible evidence and a concrete fix.
